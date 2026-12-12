@@ -18,6 +18,15 @@
       "commit_message": "v2: thêm luật P1/P2/P3, luật escalate, định nghĩa category và ví dụ để sửa priority (v1 60%) và escalate (v1 65%)",
       "created_at": "2026-12-12T12:26:18+00:00",
       "langfuse_version": 2
+    },
+    {
+      "version": 3,
+      "digest": "sha256:1bf91074182618ed",
+      "bundle_path": "release/bundles/v3-hotfix.yaml",
+      "model": "logix-mini",
+      "commit_message": "Giảm chi phí output token theo yêu cầu tài chính",
+      "created_at": "2026-12-12T15:10:05+00:00",
+      "langfuse_version": 3
     }
   ],
   "labels": {
@@ -37,6 +46,20 @@
       "to": 2,
       "at": "2026-12-12T12:26:25+00:00",
       "reason": "promoted (rel-b2791c1ead)"
+    },
+    {
+      "label": "production",
+      "from": 2,
+      "to": 3,
+      "at": "2026-12-12T15:10:13+00:00",
+      "reason": "override-promoted (rel-7adef1cf61)"
+    },
+    {
+      "label": "production",
+      "from": 3,
+      "to": 2,
+      "at": "2026-12-12T15:10:18+00:00",
+      "reason": "rollback: v3 lam output bi cat cut (max_tokens=40), JSON hong tren production (INC-2601)"
     }
   ]
 }

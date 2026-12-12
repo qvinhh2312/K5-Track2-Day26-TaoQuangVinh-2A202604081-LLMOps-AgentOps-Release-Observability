@@ -1,0 +1,14 @@
+# 2026-12-12T15:10:20Z
+$ python src/run.py status
+production -> v2 sha256:d1113529b7f99a82 (release/bundles/v2.yaml)
+  v1 sha256:417e8368e80dc27a logix-mini release/bundles/v1.yaml | v1 baseline production
+  v2 sha256:d1113529b7f99a82 logix-mini release/bundles/v2.yaml | v2: thêm luật P1/P2/P3, luật escalate, định nghĩa category và ví dụ để sửa priority (v1 60%) và escalate (v1 65%) <- production
+  v3 sha256:1bf91074182618ed logix-mini release/bundles/v3-hotfix.yaml | Giảm chi phí output token theo yêu cầu tài chính
+
+Audit gần nhất:
+  2026-12-12T12:26:19+00:00 rel-1430f06b0e INCONCLUSIVE paused             v2 -> production v1
+  2026-12-12T12:26:25+00:00 rel-b2791c1ead PASS         promoted           v2 -> production v2
+  2026-12-12T15:10:06+00:00 rel-80569ef5a1 FAIL         blocked            v3 -> production v2
+  2026-12-12T15:10:13+00:00 rel-7adef1cf61 FAIL         override-promoted  v3 -> production v3
+  2026-12-12T15:10:19+00:00 rel-d2add3208e ROLLBACK     rolled-back        v2 -> production v2
+exit=0

@@ -1,0 +1,4 @@
+# 2026-12-12T15:10:17Z
+$ python src/run.py rollback --to-version 2 --reason v3 lam output bi cat cut (max_tokens=40), JSON hong tren production --ticket INC-2601
+Đã rollback: production -> v2 (release rel-d2add3208e)
+exit=0
