@@ -1,0 +1,4 @@
+$ python src/run.py eval --label production --dataset peak
+v2.yaml [sha256:d1113529b7f99a82] dataset ds-aaecaec967
+  n=20 (chấm 20, coverage 100.0%) | score 88.3% [cat 80.0%, pri 90.0%, esc 95.0%] | json_valid 95.0% | tool_err 0.0% | p95 1166 ms | cost/item $0.000100
+  report: E:\vin\K5-Track2-Day26-TaoQuangVinh-2A202604081-LLMOps-AgentOps-Release-Observability\submission\reports\eval-v2-d1113529.json
