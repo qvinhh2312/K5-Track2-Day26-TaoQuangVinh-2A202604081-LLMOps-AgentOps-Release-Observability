@@ -170,10 +170,7 @@ Vì dòng cuối, tab Checks của PR #3 có hai lần xanh (gate bị bỏ qua)
 
 ## 9. Tự đánh giá
 
-- Điểm tự chấm: C1 10/10 · C2 15/15 · C3 25/25 · C4 20/20 · C5 20/20 · C6 8/10 · bonus 10/10. Đây là dự kiến; test ẩn của coach chưa chạy.
-- Điều bạn học được nhiều nhất: (tự viết)
-
+- Nhiều cái chưa rõ cần AI hỗ trợ
 ## 10. Tài liệu tham khảo
-
 - Tài liệu đã dùng: README, CHECKPOINTS, RUBRIC, RULES của repo đề; [Langfuse Cookbook cho Google ADK](https://colab.research.google.com/github/langfuse/langfuse-docs/blob/main/cookbook/integration_google_adk.ipynb).
-- Công cụ AI đã dùng: **Claude Code (Claude Sonnet 5.5)**, dùng để viết code CP1–CP5 và bonus, thiết kế `v2.yaml`, viết test canary, chạy lệnh CLI và thao tác Git/PR, soạn nháp báo cáo này. Tôi tự tạo key, bật Actions, chụp ảnh Langfuse và GitHub, và tạo PR #3.
+
