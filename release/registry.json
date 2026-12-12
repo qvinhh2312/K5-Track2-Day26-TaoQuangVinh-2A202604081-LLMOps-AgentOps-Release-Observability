@@ -9,10 +9,19 @@
       "commit_message": "v1 baseline production",
       "created_at": "2026-12-12T12:23:02+00:00",
       "langfuse_version": 1
+    },
+    {
+      "version": 2,
+      "digest": "sha256:d1113529b7f99a82",
+      "bundle_path": "release/bundles/v2.yaml",
+      "model": "logix-mini",
+      "commit_message": "v2: thêm luật P1/P2/P3, luật escalate, định nghĩa category và ví dụ để sửa priority (v1 60%) và escalate (v1 65%)",
+      "created_at": "2026-12-12T12:26:18+00:00",
+      "langfuse_version": 2
     }
   ],
   "labels": {
-    "production": 1
+    "production": 2
   },
   "label_history": [
     {
@@ -21,6 +30,13 @@
       "to": 1,
       "at": "2026-12-12T12:23:03+00:00",
       "reason": "bootstrap"
+    },
+    {
+      "label": "production",
+      "from": 1,
+      "to": 2,
+      "at": "2026-12-12T12:26:25+00:00",
+      "reason": "promoted (rel-b2791c1ead)"
     }
   ]
 }
